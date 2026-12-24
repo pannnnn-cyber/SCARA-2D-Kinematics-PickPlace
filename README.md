@@ -9,6 +9,7 @@
 A Python robotics engineering project implementing a **2D two-link planar SCARA pick-and-place manipulator** using strict chained $3 \times 3$ homogeneous transformation matrices, workspace boundary safety checks, a two-stage coarse-to-fine forward-kinematics (FK) grid solver, minimum-travel elbow continuity selection, and real-time 2D Matplotlib trajectory animation.
 
 - **Demo Video (<= 3 min):** [Watch full 4-case demonstration on Google Drive](https://drive.google.com/file/d/1TIFG-HRp63pmmXO58k6Dwn7VKZCS1UmD/view?usp=sharing)
+- **Technical Report (PDF):** [Read 6-page Engineering Report (`docs/Technical_Report.pdf`)](docs/Technical_Report.pdf)
 
 ---
 
@@ -103,6 +104,8 @@ SCARA-2D-Kinematics-PickPlace/
 │   ├── fig_kinematics.png
 │   ├── fig_case_1.png
 │   └── fig_case_4.png
+├── docs/
+│   └── Technical_Report.pdf   # 6-page engineering report (formulation, results, figures)
 ├── scara_pick_place.py        # Core 3x3 FK solver, workspace guard, continuity selector & 2D animator
 ├── test_kinematics.py         # Unit & benchmark verification suite (Cases 1–4)
 ├── requirements.txt           # Python dependencies (numpy, matplotlib)
